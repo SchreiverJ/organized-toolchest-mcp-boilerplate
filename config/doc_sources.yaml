@@ -1,0 +1,39 @@
+projects:
+  data_pipeline:
+    repo: "https://github.com/your-company/data-pipeline.git"
+    docs_path: "docs/mcp/"
+    branch: "main"
+    description: "Data pipeline operations documentation"
+    # When team adds docs to their repo at docs/mcp/, they get automatically synced
+
+  user_service:
+    repo: "https://github.com/your-company/user-service.git" 
+    docs_path: "docs/operations/"
+    branch: "main"
+    description: "User service monitoring and troubleshooting"
+
+  analytics:
+    repo: "https://github.com/your-company/analytics-platform.git"
+    docs_path: "docs/mcp-tools/"
+    branch: "main"
+    description: "Analytics platform investigation tools"
+
+  api_gateway:
+    repo: "https://github.com/your-company/api-gateway.git"
+    docs_path: "docs/debugging/"
+    branch: "main"
+    description: "API gateway configuration and debugging"
+
+# Example of what each project should include in their docs/mcp/ directory:
+#
+# project-repo/docs/mcp/
+# ├── config.yaml              # Environment configs (URLs, connections)
+# ├── tools/                   # Tool usage examples
+# │   ├── airflow-debugging.md
+# │   └── api-monitoring.md
+# ├── runbooks/                # Investigation workflows
+# │   ├── user-login-issues.md
+# │   └── data-pipeline-failures.md
+# └── environments/            # Per-environment configs
+#     ├── staging.yaml
+#     └── prod.yaml

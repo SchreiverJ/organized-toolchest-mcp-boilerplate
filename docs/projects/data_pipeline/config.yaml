@@ -1,0 +1,9 @@
+environments:
+  prod:
+    airflow_url: "https://airflow.prod.company.com"
+    database_url: "postgresql://prod-db:5432/analytics" 
+    api_base_url: "https://api.prod.company.com"
+  staging:
+    airflow_url: "https://airflow.staging.company.com"
+    database_url: "postgresql://staging-db:5432/analytics"
+    api_base_url: "https://api.staging.company.com"

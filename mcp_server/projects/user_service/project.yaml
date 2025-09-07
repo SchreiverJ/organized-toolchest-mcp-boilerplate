@@ -1,0 +1,9 @@
+name: "user_service"
+description: "User authentication and profile service monitoring tools"
+tags: ["api", "auth", "users", "microservice"]
+tools:
+  - "api_monitoring_tools"
+  - "auth_tools"
+related_projects:
+  - "data_pipeline"  # Data consumer
+  - "api_gateway"    # Traffic source

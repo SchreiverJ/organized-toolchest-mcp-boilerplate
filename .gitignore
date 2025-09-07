@@ -1,0 +1,82 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+sync/
+
+# UV
+# uv.lock  # Keep lock file for reproducible builds
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Testing
+.coverage
+.pytest_cache/
+coverage/
+.tox/
+.nox/
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Project specific
+*.stl
+test-images/
+debug_*.py
+*_debug*
+temp/
+tmp/
+
+# Generated files
+mario_*.stl
+*_test.stl
+examples/output/*.stl
+!examples/output/mario_cookie_cutter_example.stl
+
+# Logs
+*.log
+logs/

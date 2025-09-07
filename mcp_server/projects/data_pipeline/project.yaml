@@ -1,0 +1,9 @@
+name: "data_pipeline"
+description: "Data pipeline monitoring and debugging tools"
+tags: ["data", "etl", "airflow", "analytics"]
+tools:
+  - "airflow_tools"
+  - "data_quality_tools"
+related_projects:
+  - "user_service"  # Source data
+  - "analytics"     # Downstream consumer

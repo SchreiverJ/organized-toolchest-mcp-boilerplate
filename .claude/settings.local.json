@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(uv:*)",
+      "Bash(find:*)",
+      "Bash(timeout 5s uv run:*)",
+      "Bash(source:*)",
+      "Bash(npm run pack:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
